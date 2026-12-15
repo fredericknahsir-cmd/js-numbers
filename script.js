@@ -55,3 +55,10 @@ if (discountInput.value.trim() === "" ||
     result.textContent = "Enter a discount from 0 to 100.";
     return;
 }
+
+const subtotal = price * qty;
+const savings = subtotal * (discount / 100);
+const total = subtotal - savings;
+result.textContent = 'Subtotal: $${subtotal.toFixed(2)} \
+    Saving: $${savings.toFixed(2)} \
+    Total: $${total.toFixed()}';
