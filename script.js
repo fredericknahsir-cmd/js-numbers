@@ -62,3 +62,10 @@ const total = subtotal - savings;
 result.textContent = 'Subtotal: $${subtotal.toFixed(2)} \
     Saving: $${savings.toFixed(2)} \
     Total: $${total.toFixed()}';
+
+    const sample = 123.456;
+    console.log(sample.toFixed(2));
+    console.log(sample.toPrecision(4));
+    console.log(sample.toString());
+    console.log(typeof sample.toFixed(2));
+    console.log(typeof sample);
