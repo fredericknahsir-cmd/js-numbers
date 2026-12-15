@@ -45,3 +45,13 @@ function calculateOrder() {
 }
 
 calculateButton.addEventListener("click", calculateOrder);
+
+const discountInput = document.getElementById("discount");
+
+const discount = Number(discountInput.value);
+if (discountInput.value.trim() === "" ||
+    !Number.isFinite(discount) ||
+    discount < 0 || discount > 100) {
+    result.textContent = "Enter a discount from 0 to 100.";
+    return;
+}
